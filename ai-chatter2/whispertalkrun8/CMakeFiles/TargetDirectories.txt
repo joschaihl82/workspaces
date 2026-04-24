@@ -1,0 +1,3 @@
+/wrk/josh/ai-chatter2/whispertalkrun8/CMakeFiles/talkllama.dir
+/wrk/josh/ai-chatter2/whispertalkrun8/CMakeFiles/edit_cache.dir
+/wrk/josh/ai-chatter2/whispertalkrun8/CMakeFiles/rebuild_cache.dir

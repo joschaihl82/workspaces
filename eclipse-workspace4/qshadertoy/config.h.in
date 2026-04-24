@@ -1,0 +1,2 @@
+#define qshadertoy_VERSION_MAJOR @qshadertoy_VERSION_MAJOR@
+#define qshadertoy_VERSION_MINOR @qshadertoy_VERSION_MINOR@

@@ -1,0 +1,2 @@
+#define digisim2_VERSION_MAJOR @digisim2_VERSION_MAJOR@
+#define digisim2_VERSION_MINOR @digisim2_VERSION_MINOR@

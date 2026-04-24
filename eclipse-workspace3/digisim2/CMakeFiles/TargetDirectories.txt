@@ -1,0 +1,3 @@
+/home/josh/eclipse-workspace/digisim2/CMakeFiles/digsim_qt6.dir
+/home/josh/eclipse-workspace/digisim2/CMakeFiles/edit_cache.dir
+/home/josh/eclipse-workspace/digisim2/CMakeFiles/rebuild_cache.dir

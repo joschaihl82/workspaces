@@ -1,0 +1,60 @@
+In file included from kvm.c:37:
+/usr/include/x86/kvm.h:64:10: error: use of undeclared identifier 'vm_guest'
+   64 |         return (vm_guest == VM_GUEST_KVM &&
+      |                 ^
+/usr/include/x86/kvm.h:64:22: error: use of undeclared identifier 'VM_GUEST_KVM'
+   64 |         return (vm_guest == VM_GUEST_KVM &&
+      |                             ^
+kvm.c:157:10: error: use of undeclared identifier 'KVM_EXIT_UNKNOWN'
+  157 |     case KVM_EXIT_UNKNOWN: return "UNKNOWN";
+      |          ^
+kvm.c:158:10: error: use of undeclared identifier 'KVM_EXIT_EXCEPTION'
+  158 |     case KVM_EXIT_EXCEPTION: return "EXCEPTION";
+      |          ^
+kvm.c:159:10: error: use of undeclared identifier 'KVM_EXIT_IO'
+  159 |     case KVM_EXIT_IO: return "IO";
+      |          ^
+kvm.c:160:10: error: use of undeclared identifier 'KVM_EXIT_HYPERCALL'
+  160 |     case KVM_EXIT_HYPERCALL: return "HYPERCALL";
+      |          ^
+kvm.c:161:10: error: use of undeclared identifier 'KVM_EXIT_DEBUG'
+  161 |     case KVM_EXIT_DEBUG: return "DEBUG";
+      |          ^
+kvm.c:162:10: error: use of undeclared identifier 'KVM_EXIT_HLT'
+  162 |     case KVM_EXIT_HLT: return "HLT";
+      |          ^
+kvm.c:163:10: error: use of undeclared identifier 'KVM_EXIT_MMIO'
+  163 |     case KVM_EXIT_MMIO: return "MMIO";
+      |          ^
+kvm.c:164:10: error: use of undeclared identifier 'KVM_EXIT_IRQ_WINDOW_OPEN'
+  164 |     case KVM_EXIT_IRQ_WINDOW_OPEN: return "IRQ_WINDOW_OPEN";
+      |          ^
+kvm.c:165:10: error: use of undeclared identifier 'KVM_EXIT_SHUTDOWN'
+  165 |     case KVM_EXIT_SHUTDOWN: return "SHUTDOWN";
+      |          ^
+kvm.c:166:10: error: use of undeclared identifier 'KVM_EXIT_FAIL_ENTRY'
+  166 |     case KVM_EXIT_FAIL_ENTRY: return "FAIL_ENTRY";
+      |          ^
+kvm.c:167:10: error: use of undeclared identifier 'KVM_EXIT_INTR'
+  167 |     case KVM_EXIT_INTR: return "INTR";
+      |          ^
+kvm.c:168:10: error: use of undeclared identifier 'KVM_EXIT_SET_TPR'
+  168 |     case KVM_EXIT_SET_TPR: return "SET_TPR";
+      |          ^
+kvm.c:169:10: error: use of undeclared identifier 'KVM_EXIT_TPR_ACCESS'
+  169 |     case KVM_EXIT_TPR_ACCESS: return "TPR_ACCESS";
+      |          ^
+kvm.c:170:10: error: use of undeclared identifier 'KVM_EXIT_S390_SIEIC'
+  170 |     case KVM_EXIT_S390_SIEIC: return "S390_SIEIC";
+      |          ^
+kvm.c:171:10: error: use of undeclared identifier 'KVM_EXIT_S390_RESET'
+  171 |     case KVM_EXIT_S390_RESET: return "S390_RESET";
+      |          ^
+kvm.c:172:10: error: use of undeclared identifier 'KVM_EXIT_DCR'
+  172 |     case KVM_EXIT_DCR: return "DCR";
+      |          ^
+kvm.c:173:10: error: use of undeclared identifier 'KVM_EXIT_NMI'
+  173 |     case KVM_EXIT_NMI: return "NMI";
+      |          ^
+fatal error: too many errors emitted, stopping now [-ferror-limit=]
+20 errors generated.

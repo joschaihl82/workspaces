@@ -1,0 +1,2 @@
+#define whispercpp5_VERSION_MAJOR @whispercpp5_VERSION_MAJOR@
+#define whispercpp5_VERSION_MINOR @whispercpp5_VERSION_MINOR@

@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/digsim_qt6.dir/link.d CMakeFiles/digsim_qt6.dir/digisim2.cpp.o -o digsim_qt6  /usr/lib/x86_64-linux-gnu/libQt6Widgets.so.6.8.2 /usr/lib/x86_64-linux-gnu/libQt6Gui.so.6.8.2 /usr/lib/x86_64-linux-gnu/libGLX.so /usr/lib/x86_64-linux-gnu/libOpenGL.so /usr/lib/x86_64-linux-gnu/libQt6Core.so.6.8.2
